@@ -1,0 +1,1 @@
+Customers can count on fast delivery and customized services anywhere in the world, as [Shoghi](https://www.shoghicom.com/) provides tailor-made products, services and technical support along with the local needs and demands, making SHOGHI, a single turnkey source for obtaining the tested and proven best intelligence.
